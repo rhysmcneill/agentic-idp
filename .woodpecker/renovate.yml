@@ -4,7 +4,7 @@ when:
 
 steps:
   - name: mint-github-app-token
-    image: ghcr.io/mshekow/github-app-installation-token:2026.07.26@sha256:9c818c32d25be97ff940b8ee0ee5a85b620ef618dfcbe73ad5b64fda81a0a541
+    image: ghcr.io/mshekow/github-app-installation-token:2026.11.12@sha256:80e94e6d6894ea1c60486affeec7279ce5179569d46d4cdb926d34754ed7b6ad
     commands:
       - echo "$RENOVATE_GITHUB_APP_PRIVATE_KEY" > /tmp/renovate-app-key.pem
       - node /app/index.js "$RENOVATE_GITHUB_APP_ID" "$RENOVATE_GITHUB_APP_INSTALLATION_ID" /tmp/renovate-app-key.pem > .renovate-token
