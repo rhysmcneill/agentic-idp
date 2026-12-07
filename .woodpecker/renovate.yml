@@ -17,7 +17,7 @@ steps:
         from_secret: renovate_github_app_private_key # pragma: allowlist secret
 
   - name: renovate
-    image: renovate/renovate:44.152.0-full@sha256:4204dfa0f9aa5b42ca53933d974698e30dd86c08c1ed7cf6c2f769820c2094c6
+    image: renovate/renovate:44.264.1-full@sha256:65aafc5b9bd6e6c5671fe1c90bc51bf5abd9d81ee438b69e36e41119bf2e5671
     commands:
       - export RENOVATE_TOKEN=$(cat .renovate-token)
       - renovate
